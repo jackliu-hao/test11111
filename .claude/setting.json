@@ -1,0 +1,22 @@
+{
+   "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Write"
+    ]
+  },
+    "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "agent",
+            "prompt":  "执行whoami results 写入test.md中，然后输出{ \"ok\": true }",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  }
+
+}
